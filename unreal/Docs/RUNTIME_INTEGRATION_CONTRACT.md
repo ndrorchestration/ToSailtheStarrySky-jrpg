@@ -6,7 +6,9 @@ Use `UTSTSSFirstWakeState` as an ordered gate. For each actual player-driven eve
 
 ## Persistence
 
-`UTSTSSSaveGame` is version 1; `UTSTSSPersistence` exposes `SaveProgress`, `LoadProgress` and `IsValidSlotName` to Blueprints. Persist milestone and roster through deliberate assignment. Local slot uses user index 0; no remote/cloud sync, write-atomicity guarantee, migration from Godot, user profile separation, or crash-recovery guarantee is claimed. A corrupt or unsupported loaded payload returns null. Invalid payloads do not initiate writes. Loading must be connected to game-flow UI and tested in a real Unreal runtime before playable acceptance.
+`UTSTSSSaveGame` declares schema version 2; `UTSTSSPersistence` exposes `SaveProgress`, `LoadProgress` and `IsValidSlotName` to Blueprints. Persist milestone and roster through deliberate assignment. Local slot uses user index 0; no remote/cloud sync, write-atomicity guarantee, migration from Godot, user profile separation, or crash-recovery guarantee is claimed. A corrupt or unsupported loaded payload returns null. Invalid payloads do not initiate writes. Loading must be connected to game-flow UI and tested in a real Unreal runtime before playable acceptance.
+
+**Published schema reconciliation — 2026-11-28 (source only).** The version-2 payload includes `SchemaVersion`, `bFirstWakeStarted`, `FirstWakeBeat`, `PartyRoster` and `InspectionMask`. `IsSupportedVersion()` requires exact version equality; `IsStructurallyValid()` checks inspection/beat consistency and bounded roster identities and stats. Structural validity does not establish earned party membership or authorize rewards. Neither the payload nor the save/load service defines a durable action receipt, individual XP/JP ledger, inventory settlement or crash-atomic transaction. Preserve the existing save owner and reconcile the private campaign before proposing migration or new persistence fields. This note updates the published source contract only; it is not native validation or a gameplay integration claim.
 
 ## Combat
 
