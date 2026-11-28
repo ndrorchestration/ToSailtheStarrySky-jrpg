@@ -23,7 +23,9 @@ class FirstWakeDependencyContractTests(unittest.TestCase):
         result = checker.check_snapshot(*self.original)
         self.assertEqual(result["status"], "SOURCE_DECLARATIONS_MATCH_NOT_NATIVE_VERIFICATION")
         self.assertEqual(result["engine_family"], "5.8")
-        self.assertEqual(result["module_count"], 10)
+        self.assertEqual(result["module_count"], 12)
+        for cinematic_module in ("LevelSequence", "MovieScene"):
+            self.assertIn(cinematic_module, result["public_native_dependencies"])
         self.assertEqual(self.original[0]["project"]["native_module_dependencies"].count("CinematicCamera"), 1)
         self.assertEqual(result["enabled_plugins"], ["PythonScriptPlugin"])
         self.assertFalse(result["unreal_native_execution"])
@@ -124,3 +126,4 @@ class FirstWakeDependencyContractTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+

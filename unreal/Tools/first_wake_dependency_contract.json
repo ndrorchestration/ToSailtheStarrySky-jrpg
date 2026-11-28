@@ -12,7 +12,8 @@
       "Core",
       "CoreUObject",
       "Engine",
-      "InputCore", "UMG", "MediaAssets", "SlateCore", "AudioMixer", "CinematicCamera", "PhysicsCore"
+      "InputCore", "UMG", "MediaAssets", "SlateCore", "AudioMixer", "CinematicCamera", "PhysicsCore",
+      "LevelSequence", "MovieScene"
     ],
     "target_build_settings": "V7",
     "target_include_order": "Unreal5_8",
@@ -46,3 +47,4 @@
     "root_authority_owner": "separate PR #657 / #711 review"
   }
 }
+
