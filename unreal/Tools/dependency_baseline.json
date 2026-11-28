@@ -13,7 +13,8 @@
       "Core",
       "CoreUObject",
       "Engine",
-      "InputCore", "UMG", "MediaAssets", "SlateCore", "AudioMixer", "CinematicCamera", "PhysicsCore"
+      "InputCore", "UMG", "MediaAssets", "SlateCore", "AudioMixer", "CinematicCamera", "PhysicsCore",
+      "LevelSequence", "MovieScene"
     ],
     "enabled_project_plugins": [
       "PythonScriptPlugin"
@@ -44,3 +45,4 @@
     "merge_or_release_authorized": false
   }
 }
+
