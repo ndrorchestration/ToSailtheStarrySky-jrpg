@@ -1,0 +1,24 @@
+{
+  "status": "PROVISIONAL_EDITORIAL_TIMING_NOT_NATIVE",
+  "fps": 24,
+  "holds": [
+    {"after_frame": 480, "duration_frames": 144},
+    {"after_frame": 912, "duration_frames": 96},
+    {"after_frame": 1200, "duration_frames": 120},
+    {"after_frame": 1416, "duration_frames": 48}
+  ],
+  "shots": [
+    {"id": "stars", "start_frame": 0, "end_frame": 156, "intent": "Celestial awakening; no fabricated camera transform."},
+    {"id": "planet", "start_frame": 156, "end_frame": 384, "intent": "Planetary curvature and coherent celestial lighting; geography unverified."},
+    {"id": "dawn", "start_frame": 384, "end_frame": 624, "intent": "Dawn and a quiet visual hold."},
+    {"id": "descent", "start_frame": 624, "end_frame": 852, "intent": "Atmospheric descent; transition method unresolved."},
+    {"id": "region", "start_frame": 852, "end_frame": 1056, "intent": "Partial regional view; preserve the exploration reveal."},
+    {"id": "greenwood", "start_frame": 1056, "end_frame": 1332, "intent": "Canopy and forest approach; actual anchors unresolved."},
+    {"id": "petunia", "start_frame": 1332, "end_frame": 1560, "intent": "Intimate botanical detail and breathing room; actual focus unverified."},
+    {"id": "ender", "start_frame": 1560, "end_frame": 1776, "intent": "Ender seated at the forest crossroads and final internal thought."},
+    {"id": "reaction", "start_frame": 1776, "end_frame": 1824, "intent": "Quiet transition from thought into spoken dialogue."},
+    {"id": "discordance", "start_frame": 1824, "end_frame": 1944, "intent": "Examine the staff and hear the harmonic discordance."},
+    {"id": "resolution", "start_frame": 1944, "end_frame": 2088, "intent": "Adjust and stabilize the harmonic response."},
+    {"id": "handoff", "start_frame": 2088, "end_frame": 2184, "intent": "Stand, orient toward Hilltonia and hand over control; state continuity unverified."}
+  ]
+}
