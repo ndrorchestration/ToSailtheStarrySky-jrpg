@@ -29,8 +29,19 @@ def inspect_startup_log(text: str):
         raise ValueError("Unreal startup error(s): " + ", ".join(errors))
     if not all(s in text for s in CLEAN_SHUTDOWN):
         raise ValueError("No complete clean shutdown recorded by Unreal")
-    if "LogInit:" not in text or "LogExit:" not in text:
+    # Require one ordered lifecycle, not merely the presence of marker strings.
+    # A concatenated or truncated subsequent session must not inherit a prior
+    # session's clean-shutdown evidence.
+    lines = text.splitlines()
+    init = [i for i, line in enumerate(lines) if "LogInit:" in line]
+    exits = [i for i, line in enumerate(lines) if CLEAN_SHUTDOWN[0] in line]
+    closed = [i for i, line in enumerate(lines) if CLEAN_SHUTDOWN[1] in line]
+    if not init:
         raise ValueError("Startup or exit lifecycle evidence missing")
+    if (len(exits) != 1 or len(closed) != 1
+            or not max(init) < exits[0] < closed[0]
+            or any(line.strip() for line in lines[closed[0] + 1:])):
+        raise ValueError("Invalid or ambiguous startup/shutdown lifecycle order")
     return {
         "status": "UNREAL_PROCESS_LOG_CLEAN_NOT_GAMEPLAY_APPROVAL",
         "fatal_signatures": [],
