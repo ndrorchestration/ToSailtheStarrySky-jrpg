@@ -50,5 +50,25 @@ Log file closed, 11/01/26 21:00:00
             inspect_startup_log("LogExit: Exiting.\nLog file closed,")
 
 
+    def test_reversed_lifecycle_is_rejected(self):
+        with self.assertRaisesRegex(ValueError, "lifecycle"):
+            inspect_startup_log("LogExit: Exiting.\nLog file closed,\nLogInit: Engine")
+
+    def test_truncated_second_session_is_rejected(self):
+        with self.assertRaisesRegex(ValueError, "lifecycle"):
+            inspect_startup_log(GOOD + "LogInit: second startup\n")
+
+    def test_concatenated_clean_sessions_are_ambiguous(self):
+        with self.assertRaisesRegex(ValueError, "lifecycle"):
+            inspect_startup_log(GOOD + GOOD)
+
+    def test_close_before_exit_is_rejected(self):
+        with self.assertRaisesRegex(ValueError, "lifecycle"):
+            inspect_startup_log("LogInit: Engine\nLog file closed,\nLogExit: Exiting.")
+
+    def test_trailing_whitespace_is_allowed(self):
+        self.assertTrue(inspect_startup_log(GOOD + "\n  \n")["shutdown_complete"])
+
+
 if __name__ == "__main__":
     unittest.main()
