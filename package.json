@@ -29,7 +29,7 @@
     "nw": "^0.116.0",
     "nwjs": "^1.4.4",
     "playwright": "^1.63.0",
-    "nw-builder": "^4.5.0"
+    "nw-builder": "^4.27.0"
   },
   "private": true,
   "scripts": {
