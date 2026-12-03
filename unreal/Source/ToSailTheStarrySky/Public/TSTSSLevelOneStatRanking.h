@@ -3,7 +3,7 @@
 #include "CoreMinimal.h"
 
 // Source-only, review-stage Level 1 stat profile; NOT a SaveGame/Blueprint schema.
-// These numeric fields are acceptance inputs, not creator-approved game values.
+// Level 1 HP baseline is creator-approved (2026-12-03); MAG/MP inputs remain illustrative.
 // In particular, MaxMagicPoints is NOT implicitly FTSTSSCombatant::MaxResource.
 struct FTSTSSLevelOneRankCandidate
 {
@@ -31,7 +31,7 @@ public:
         {
             if (!IsKnownCharacter(Character.CharacterId)
                 || Character.Level != 1
-                || Character.MaxHealth < 1 || Character.MaxHealth > MaxReviewStat
+                || Character.MaxHealth != ApprovedBaseHealth(Character.CharacterId)
                 || Character.MaxMagicPoints < 0 || Character.MaxMagicPoints > MaxReviewStat
                 || Character.MagicPower < 0 || Character.MagicPower > MaxReviewStat
                 || ById.Contains(Character.CharacterId))
@@ -70,6 +70,17 @@ public:
 
 private:
     static constexpr int32 MaxReviewStat = 999999;
+
+    // Unmodified Level 1 MaxHP only; not recruitment or live combat HP.
+    static int32 ApprovedBaseHealth(FName Id)
+    {
+        if (Id == FName(TEXT("Reson"))) return 123;
+        if (Id == FName(TEXT("Ionia"))) return 101;
+        if (Id == FName(TEXT("Aepex"))) return 92;
+        if (Id == FName(TEXT("Ender"))) return 86;
+        if (Id == FName(TEXT("Lyra"))) return 85;
+        return 0;
+    }
 
     static bool IsKnownCharacter(FName Id)
     {
