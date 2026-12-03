@@ -5,7 +5,8 @@
 #include "TSTSSLevelOneReviewAsset.generated.h"
 
 // DRAFT level-one data for DESIGN REVIEW ONLY. Nothing here is a live combatant,
-// a SaveGame field, a spell authorization, or creator-approved numerical balance.
+// a SaveGame field, a spell authorization, or live balance approval.
+// Level 1 base HP alone is approved; MAG/MP and growth remain open.
 USTRUCT(BlueprintType)
 struct FTSTSSLevelOneDraftStats
 {
