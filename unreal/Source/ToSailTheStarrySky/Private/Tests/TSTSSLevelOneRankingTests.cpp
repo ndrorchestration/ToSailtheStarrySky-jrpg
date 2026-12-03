@@ -24,14 +24,13 @@ IMPLEMENT_SIMPLE_AUTOMATION_TEST(FTSTSSLevelOneRankReviewTest,
 
 bool FTSTSSLevelOneRankReviewTest::RunTest(const FString& Parameters)
 {
-    // Fixtures deliberately illustrative; no numeric canon or default character
-    // initialization is inferred from these values.
+    // HP fixtures reflect creator-approved Level 1 base values; MP/MAG remain illustrative.
     const TArray<FTSTSSLevelOneRankCandidate> Baseline{
-        ReviewProfile(TEXT("Ender"), 101, 64, 27),
-        ReviewProfile(TEXT("Ionia"), 112, 28, 8),
-        ReviewProfile(TEXT("Lyra"), 86, 52, 19),
+        ReviewProfile(TEXT("Ender"), 86, 64, 27),
+        ReviewProfile(TEXT("Ionia"), 101, 28, 8),
+        ReviewProfile(TEXT("Lyra"), 85, 52, 19),
         ReviewProfile(TEXT("Reson"), 123, 20, 9),
-        ReviewProfile(TEXT("Aepex"), 108, 38, 11)
+        ReviewProfile(TEXT("Aepex"), 92, 38, 11)
     };
     TestTrue(TEXT("Approved Level 1 relative rankings"), 
         FTSTSSLevelOneRankContract::Validate(Baseline));
@@ -43,12 +42,8 @@ bool FTSTSSLevelOneRankReviewTest::RunTest(const FString& Parameters)
     TestTrue(TEXT("Character array order is irrelevant"),
         FTSTSSLevelOneRankContract::Validate(Reordered));
 
-    // The creator has NOT specified an order among Ionia, Reson, Aepex.
-    // Changing their internal HP/MP/MAG ranking must remain legal.
+    // The creator has not specified the lower three MAG/MP rankings.
     TArray<FTSTSSLevelOneRankCandidate> UnrankedThree = Baseline;
-    UnrankedThree[1].MaxHealth = 150;
-    UnrankedThree[3].MaxHealth = 107;
-    UnrankedThree[4].MaxHealth = 120;
     UnrankedThree[1].MaxMagicPoints = 49;
     UnrankedThree[3].MaxMagicPoints = 35;
     UnrankedThree[4].MaxMagicPoints = 20;
@@ -58,12 +53,8 @@ bool FTSTSSLevelOneRankReviewTest::RunTest(const FString& Parameters)
     TestTrue(TEXT("No internal ranking imposed on Ionia/Reson/Aepex"),
         FTSTSSLevelOneRankContract::Validate(UnrankedThree));
 
-    // Strict rankings can be satisfied at the lower integer boundary, and
-    // equality among the unconstrained three is permitted.
+    // Strict MAG/MP rankings permit equality among the lower three.
     TArray<FTSTSSLevelOneRankCandidate> Boundary = Baseline;
-    Boundary[2].MaxHealth = 1; Boundary[0].MaxHealth = 2;
-    Boundary[1].MaxHealth = 3; Boundary[3].MaxHealth = 3;
-    Boundary[4].MaxHealth = 3;
     Boundary[0].MaxMagicPoints = 2; Boundary[2].MaxMagicPoints = 1;
     Boundary[1].MaxMagicPoints = 0; Boundary[3].MaxMagicPoints = 0;
     Boundary[4].MaxMagicPoints = 0;
@@ -143,9 +134,24 @@ bool FTSTSSLevelOneRankReviewTest::RunTest(const FString& Parameters)
     TestFalse(TEXT("Invalid Level 0 rejected"),
         FTSTSSLevelOneRankContract::Validate(Variant));
 
+    for (int32 Index = 0; Index < Baseline.Num(); ++Index)
+    {
+        Variant = Baseline;
+        ++Variant[Index].MaxHealth;
+        TestFalse(TEXT("One-point base HP increase rejected"), FTSTSSLevelOneRankContract::Validate(Variant));
+        Variant = Baseline;
+        --Variant[Index].MaxHealth;
+        TestFalse(TEXT("One-point base HP decrease rejected"), FTSTSSLevelOneRankContract::Validate(Variant));
+    }
+    Variant = Baseline;
+    const int32 IoniaHP = Variant[1].MaxHealth;
+    Variant[1].MaxHealth = Variant[3].MaxHealth;
+    Variant[3].MaxHealth = IoniaHP;
+    TestFalse(TEXT("Swapping HP identities rejected"), FTSTSSLevelOneRankContract::Validate(Variant));
+
     // Source inputs remain intact across all validation calls.
     TestEqual(TEXT("Reference Ender magic unchanged"), Baseline[0].MagicPower, 27);
-    TestEqual(TEXT("Reference Lyra HP unchanged"), Baseline[2].MaxHealth, 86);
+    TestEqual(TEXT("Reference Lyra HP unchanged"), Baseline[2].MaxHealth, 85);
     return true;
 }
 #endif
