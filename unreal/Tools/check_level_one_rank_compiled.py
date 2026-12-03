@@ -2,7 +2,7 @@
 """Compile the actual Unreal Level 1 rank header with minimal API stand-ins.
 
 This is a PORTABLE C++ behavioral test, NOT Unreal Engine/UHT/Blueprint or
-native Editor automation. Fixture numbers are illustrative, never stat canon.
+native Editor automation. HP fixtures match the approved baseline; MAG/MP fixtures are illustrative.
 The negative control mutates an isolated header copy and must fail.
 """
 from __future__ import annotations
@@ -84,9 +84,9 @@ static void Require(bool condition, const char* name) {
 }
 int main() {
     TArray<Stats> base = {
-        Make(L"Ender",101,64,27), Make(L"Ionia",112,28,8),
-        Make(L"Lyra",86,52,19), Make(L"Reson",123,20,9),
-        Make(L"Aepex",108,38,11)
+        Make(L"Ender",86,64,27), Make(L"Ionia",101,28,8),
+        Make(L"Lyra",85,52,19), Make(L"Reson",123,20,9),
+        Make(L"Aepex",92,38,11)
     };
     Require(FTSTSSLevelOneRankContract::Validate(base), "accepted positive");
     auto v = base;
@@ -94,15 +94,15 @@ int main() {
     Require(FTSTSSLevelOneRankContract::Validate(v), "array order independent");
     v=base; v.entries[1].MagicPower=17; v.entries[3].MagicPower=1;
     v.entries[4].MagicPower=12;
-    Require(FTSTSSLevelOneRankContract::Validate(v), "other three unranked");
+    Require(FTSTSSLevelOneRankContract::Validate(v), "other three MAG/MP unranked");
     v=base; v.entries[0].MagicPower=19;
     Require(!FTSTSSLevelOneRankContract::Validate(v), "ender mag tie");
     v=base; v.entries[2].MaxMagicPoints=28;
     Require(!FTSTSSLevelOneRankContract::Validate(v), "lyra mp tie");
-    v=base; v.entries[4].MaxHealth=101;
+    v=base; v.entries[4].MaxHealth=86;
     Require(!FTSTSSLevelOneRankContract::Validate(v), "aepex hp tie");
-    v=base; v.entries[1].MaxHealth=86;
-    Require(!FTSTSSLevelOneRankContract::Validate(v), "ionia hp too low");
+    v=base; v.entries[1].MaxHealth=100;
+    Require(!FTSTSSLevelOneRankContract::Validate(v), "rank-preserving HP drift rejected");
     v=base; v.entries[1].CharacterId=FName(L"Ender");
     Require(!FTSTSSLevelOneRankContract::Validate(v), "duplicate id");
     v=base; v.entries[4].CharacterId=FName(L"Talen");
@@ -115,9 +115,7 @@ int main() {
     Require(!FTSTSSLevelOneRankContract::Validate(v), "max MP bounds");
     v=base; v.entries[4].MagicPower=-1;
     Require(!FTSTSSLevelOneRankContract::Validate(v), "negative MAG");
-    v=base; v.entries[2].MaxHealth=1; v.entries[0].MaxHealth=2;
-    v.entries[1].MaxHealth=3; v.entries[3].MaxHealth=3;
-    v.entries[4].MaxHealth=3;
+    v=base;
     v.entries[0].MaxMagicPoints=2; v.entries[2].MaxMagicPoints=1;
     v.entries[1].MaxMagicPoints=0; v.entries[3].MaxMagicPoints=0;
     v.entries[4].MaxMagicPoints=0;
@@ -125,6 +123,15 @@ int main() {
     v.entries[1].MagicPower=0; v.entries[3].MagicPower=0;
     v.entries[4].MagicPower=0;
     Require(FTSTSSLevelOneRankContract::Validate(v), "valid integer boundary");
+    // Every ID must reject a one-point increase and decrease, even when order survives.
+    for (int i=0; i<5; ++i) {
+        v=base; ++v.entries[i].MaxHealth;
+        Require(!FTSTSSLevelOneRankContract::Validate(v), "HP +1 drift");
+        v=base; --v.entries[i].MaxHealth;
+        Require(!FTSTSSLevelOneRankContract::Validate(v), "HP -1 drift");
+    }
+    v=base; std::swap(v.entries[1].MaxHealth, v.entries[3].MaxHealth);
+    Require(!FTSTSSLevelOneRankContract::Validate(v), "HP identities swapped");
     std::cout << "PASS: " << checks << " compiled C++ rank checks (NOT UE tests)\n";
     return 0;
 }
@@ -185,7 +192,7 @@ def main() -> int:
         (tmp / "CoreMinimal.h").write_text(CORE, encoding="utf-8")
         (tmp / "rank_host.cpp").write_text(DRIVER, encoding="utf-8")
         positive = compile_and_run(tmp, "correct")
-        if positive.returncode != 0 or "PASS: 14 compiled C++ rank checks" not in positive.stdout:
+        if positive.returncode != 0 or "PASS: 25 compiled C++ rank checks" not in positive.stdout:
             raise RuntimeError(f"Real rank header behavioral tests FAILED: {positive.stdout} {positive.stderr}")
         print(positive.stdout.strip())
 
@@ -200,6 +207,16 @@ def main() -> int:
                 f"{negative.stdout} {negative.stderr}"
             )
         print("PASS: deliberate strict-MAG comparison mutation rejected")
+        hp_anchor = 'if (Id == FName(TEXT("Ionia"))) return 101;'
+        if original.count(hp_anchor) != 1:
+            raise RuntimeError("Expected Ionia HP baseline absent/ambiguous")
+        (tmp / "TSTSSLevelOneStatRanking.h").write_text(
+            original.replace(hp_anchor, hp_anchor.replace("101", "102")), encoding="utf-8"
+        )
+        hp_negative = compile_and_run(tmp, "hp_mutant")
+        if hp_negative.returncode == 0 or "FAIL: accepted positive" not in hp_negative.stderr:
+            raise RuntimeError("HP mutation negative control failed: " + hp_negative.stderr)
+        print("PASS: deliberate Ionia HP mutation rejected")
     print("ENGINE FREE ONLY: Unreal UHT, reflected DataAsset and Editor automation NOT run")
     return 0
 
