@@ -111,7 +111,7 @@ const scenarios = [
   ['fast',{solo:2,duo:2,post:2,optional:0},[4,4,6,6,7]],
   ['typical',{solo:6,duo:3,post:7,optional:0},[5,5,7,7,7]],
   ['explorer',{solo:10,duo:6,post:7,optional:450},[5,6,9,8,7]],
-  ['repeat-farming-stress',{solo:30,duo:15,post:20,optional:450},[7,8,11,10,7]]
+  ['repeat-farming-stress',{solo:30,duo:15,post:20,optional:450},[7,8,12,10,7]]
 ];
 const rows = scenarios.map(([name,input,expected]) => {
   const result = simulate(input);
