@@ -1,6 +1,8 @@
 # Unreal Engine 5.8.4 — Level 1 protagonist stat rank review
 
-**Status (2026-11-01): ACTIVE ENGINE IS UNREAL / CODE REVIEW-ONLY / NO APPROVED NUMERIC STATS.**
+**Current status (2026-12-03): UNREAL / REVIEW ONLY / LEVEL 1 BASE HP APPROVED; MAG/MP AND GROWTH OPEN.**
+
+The creator superseded the partial HP ranking: Reson 123, Ionia 101, Aepex 92, Ender 86, Lyra 85. Exact identity-bound HP validation applies only at unmodified Level 1; these are not recruitment HP or runtime defaults. Preserve existing MAG/MP relative constraints, review opt-in, and all integration holds. Earlier test evidence below is historical and does not verify the changed head.
 
 Creator superseded the previous Godot-forward plan: develop **To Sail the Starry Sky in Unreal Engine 5.8.4**, with C++/Blueprints as the forward implementation. Legacy Godot and JavaScript records may inform historical comparison, not active code ownership. Wrong-engine [Godot PR #658](https://github.com/ndrorchestration/ToSailtheStarrySky-jrpg/pull/658) was closed unmerged.
 
@@ -17,9 +19,9 @@ Creator superseded the previous Godot-forward plan: develop **To Sail the Starry
 ## Creator-approved Level 1 ranking (strict, across five)
 
 - **MAG and MP:** Ender highest; Lyra second highest; Ionia/Reson/Aepex each below Lyra. No relative order among those three.
-- **HP:** Lyra lowest; Ender second lowest; Ionia/Reson/Aepex each above Ender. No relative order among those three.
+- **HP:** Reson 123 > Ionia 101 > Aepex 92 > Ender 86 > Lyra 85 (supersedes previous partial order).
 - Validate unmodified maximum Level 1 values, before gear, temporary statuses and story energies. The Five Lights are story affinities, not free stat bonuses or spell licenses.
-- All numeric candidate fixtures are **illustrative, not creator-approved**. Historical art sheets containing numbers do not establish implementation values.
+- MAG/MP fixture values are **illustrative, not creator-approved**; base HP values are approved. Historical art sheets containing numbers do not establish implementation values.
 
 ## UE integration boundary
 
@@ -30,8 +32,8 @@ At the inspected Unreal foundation, `FTSTSSCombatant` has `Health/MaxHealth` and
 The dedicated Unreal C++ tests now also check:
 
 - **Roster array order independence:** swapping five-party entry rows cannot change acceptance; comparisons bind to canonical character IDs.
-- **Unconstrained third tier:** Ionia, Reson, Aepex may vary or tie amongst themselves for HP/MP/MAG without being assigned a ranking the creator never approved.
-- **Strict boundary behavior:** zero MP/MAG among the lower three is a valid shape when the two higher ranks are strictly greater, while zero HP remains invalid.
+- **Unconstrained third tier:** Ionia, Reson, Aepex may vary or tie among themselves for MAG/MP only; HP must match the exact approved identity mapping.
+- **Strict boundary behavior:** zero MP/MAG among the lower three is a valid shape when the two higher ranks are strictly greater, while any deviation from approved HP remains invalid.
 - **Fail-closed inputs:** negative or out-of-range inputs, Level 0 or Level 2 entries, duplicate/unknown/missing IDs, strict-rank ties and inversions are rejected.
 - **Blueprint-facing review DataAsset:** entries can be reordered without changing the verdict; the opt-in gate can be disabled again. Even an accepted shape remains numeric-design review only.
 
@@ -59,9 +61,9 @@ Record engine version, UBT/UHT result, automation test count/result, process exi
 ## Unreal Editor authoring procedure (after native compile)
 
 1. Create a `TSTSSLevelOneReviewAsset` in a noncanonical staging folder; its `Entries` is empty and `bEnableLocalReview=false` by default.
-2. Enter all five Level 1 draft profiles; do not copy the example fixture numbers as gameplay canon.
-3. Enable `bEnableLocalReview` solely to display `IsConsistentForReview` in a review-oriented Blueprint or inspector. A `true` result means only *relative ordering and input shape* passed, **not** a creator approval.
+2. Enter all five Level 1 draft profiles; use the approved base HP values; do not copy MAG/MP fixture values as gameplay canon.
+3. Enable `bEnableLocalReview` solely to display `IsConsistentForReview` in a review-oriented Blueprint or inspector. A `true` result means only *exact base HP, MAG/MP relative ordering and input shape* passed, **not** a creator approval.
 4. Do not link the review asset to `FTSTSSCombatant`, the First Wake starting-party DataAsset, SaveGame, magic permissions, or combat UI until a separate reviewed integration slice is authorized.
 
 
-Next native implementation gate: creator-approved MAG meaning, MP economy/cost and recovery rules, Level 1 numeric balances, 1–175 growth, Unreal starter-party assets, SaveGame backwards compatibility, UI, equipment and later party-join scaling. No merge, ship release, art admission or new ability permission from this review slice.
+Next native implementation gate: creator-approved MAG meaning, MP economy/cost and recovery rules, remaining Level 1 numeric balances, 1–175 growth, Unreal starter-party assets, SaveGame backwards compatibility, UI, equipment and later party-join scaling. No merge, ship release, art admission or new ability permission from this review slice.
