@@ -31,17 +31,17 @@ bool FTSTSSLevelOneReviewAssetTest::RunTest(const FString& Parameters)
     }
     TestFalse(TEXT("Empty asset cannot pass default gate"), Asset->IsConsistentForReview());
     Asset->Entries = {
-        DraftStat(TEXT("Ender"), 101, 64, 27),
-        DraftStat(TEXT("Ionia"), 112, 28, 8),
-        DraftStat(TEXT("Lyra"), 86, 52, 19),
+        DraftStat(TEXT("Ender"), 86, 64, 27),
+        DraftStat(TEXT("Ionia"), 101, 28, 8),
+        DraftStat(TEXT("Lyra"), 85, 52, 19),
         DraftStat(TEXT("Reson"), 123, 20, 9),
-        DraftStat(TEXT("Aepex"), 108, 38, 11)
+        DraftStat(TEXT("Aepex"), 92, 38, 11)
     };
     TestFalse(TEXT("Proposed numbers remain disabled by default"),
         Asset->IsConsistentForReview());
 
     Asset->bEnableLocalReview = true;
-    TestTrue(TEXT("Valid illustrative data may be reviewed locally"),
+    TestTrue(TEXT("Approved HP with illustrative MAG/MP may be reviewed locally"),
         Asset->IsConsistentForReview());
 
     // UDataAsset Editor entries are designer ordered; identity, not row position,
@@ -53,10 +53,10 @@ bool FTSTSSLevelOneReviewAssetTest::RunTest(const FString& Parameters)
     Asset->Entries.Swap(1, 3);
     Asset->Entries.Swap(0, 4);
 
-    Asset->Entries[4].MaxHealth = 100;
-    TestFalse(TEXT("HP order inversion denied even with local opt-in"),
+    Asset->Entries[4].MaxHealth = 93;
+    TestFalse(TEXT("Rank-preserving HP drift denied even with local opt-in"),
         Asset->IsConsistentForReview());
-    Asset->Entries[4].MaxHealth = 108;
+    Asset->Entries[4].MaxHealth = 92;
 
     Asset->Entries[2].ProposedMaxMP = 28;
     TestFalse(TEXT("MP ranking tie denied"),
@@ -76,7 +76,7 @@ bool FTSTSSLevelOneReviewAssetTest::RunTest(const FString& Parameters)
     TestTrue(TEXT("Local review recovers after fixing the candidate"),
         Asset->IsConsistentForReview());
 
-    // Equal low-tier stats are allowed: creator has not specified ordering
+    // Equal low-tier MAG/MP stats are allowed: creator has not specified ordering
     // among Ionia, Reson and Aepex.
     Asset->Entries[1].ProposedMAG = Asset->Entries[3].ProposedMAG;
     Asset->Entries[4].ProposedMAG = Asset->Entries[3].ProposedMAG;
