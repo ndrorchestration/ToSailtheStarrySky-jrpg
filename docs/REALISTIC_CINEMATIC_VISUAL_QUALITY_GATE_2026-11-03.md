@@ -31,8 +31,6 @@ For **each** reviewed scene or asset: record repository, branch/commit SHA; Unre
 | Aureate Wake shared hull | Side and three-quarter wide; human-scale deck/dome close-up | Coherent vessel dimensions, four wings, actual dome and recognizable silhouette; surface/contact light |
 | Skybourne | Wide silhouette + wing-root macro + playable flight POV | Four dragonfly wings, iridescence in motion, atmospheric flight and horizon |
 | Seabourne | Side/low waterline + foil/strut close-up | Hydrofoil attachment, water contact, reflected daylight, readable wakes/spray |
-| Submersible | Three-quarter wide + folded-wing/pressure seam close-up | Slightly visible tucked wings, dark-water contrast, practical lighting and depth |
-| Starbourne | Private developer-only static cardinal sail views | Four equal radial light/solar sails, shared vessel lineage, restrained gleam; no player unlock, reveals, gate changes |
 | Bridge + living quarters | Human-scale interior, forward dome, pivot before/after | Coherent coupled movement and livability; clearance/physics separately proven |
 | Ender / five protagonists | Front/profile/rear/three-quarter + face/hand close-up | Reference likeness, proper scale, believable fabrics/hair, human expression and staff grip |
 | First Wake dock, launch, splashdown, berth and repair | Wide establishing + in-control gameplay + dialogue close | Art/story continuity, atmosphere, ocean scale, readable cues and camera continuity |
@@ -42,7 +40,7 @@ For **each** reviewed scene or asset: record repository, branch/commit SHA; Unre
 ## Existing evidence as of 2026-11-03 (not new verification)
 
 - [Aureate V4 PR #732](https://github.com/ndrorchestration/ToSailtheStarrySky-jrpg/pull/732): draft/unmerged, four-map native read-only integrity and temporary bridge/quarters coupled pivot reported at head `c182cea3def0440999fe5e271efa2ebbb8461c59`. V4 D3D11 screenshot attempt ended **REQUESTED_NOT_YET_DONE** without PNG; current-head cinematic render, realistic hull/dome, continuous clearance, materials and creator approval **HOLD**. Later PR changes require new exact-head verification.
-- [Aureate ordinary modes PR #656](https://github.com/ndrorchestration/ToSailtheStarrySky-jrpg/pull/656): native D3D12 Seaborne/Submersible previews are **pre-strut**; post-strut foil placement **UNVERIFIED**; placeholder hull/dome/sky; Starbourne gate remains closed.
+- Earlier vessel review captures remain candidate-scoped; post-correction native visual acceptance is open. Unreleased capability reviews are kept private.
 - [Ender cast lookdev PR #643](https://github.com/ndrorchestration/ToSailtheStarrySky-jrpg/pull/643): four-angle calibrated native D3D11 captures reported for earlier review07 source; current-head native rerender and reference-accurate sculpt/rig/face/hair, grip, materials, gameplay integration and creator acceptance remain **OPEN**. Character hair reference conflict requires creator resolution.
 - [Atmospheric-sky draft #705](https://github.com/ndrorchestration/ToSailtheStarrySky-jrpg/pull/705) has a reported black-sky visual hold, not a validated atmospheric solution; independently validate exact-head state.
 - Previous [visual benchmark scene](VISUAL_BENCHMARK_SCENE.md) and [world/ship visual direction](WORLD_SHIP_VISUAL_DIRECTION.md) define earlier art ambitions, not current Unreal acceptance or approved final proportions.
@@ -51,7 +49,7 @@ For **each** reviewed scene or asset: record repository, branch/commit SHA; Unre
 
 1. **First:** on #732's isolated Windows UE 5.8.4 review sandbox, capture **one** actual Skybourne V4 D3D11/D3D12 native GPU PNG after memory/resource preflight, using a named Editor automation controller that waits for capture completion and checks dimensions/pixels/hash. No screenshot = HOLD.
 2. Compare that exact asset/image with creator-approved vessel reference: scale proxy, four-wing silhouette, geodesic dome/quarters relation, curvature, lighting, atmospheric separation and 50% thumbnail. Write a punch-list with screenshot annotations; keep V4 lookdev unapproved until human review.
-3. Reuse identical camera/light rig to capture Seabourne/Submersible and developer-only Starbourne; review specific mechanical silhouettes without opening Starbourne access.
+3. Reuse identical camera/light rigs for approved vessel review views. Conduct unreleased capability comparisons in private, without opening access gates.
 4. Apply same criteria to Ender close-up (face/hair/fabric/staff grip) and a playable First Wake environment shot. Select one small improvement per scene, rerender, compare, test, record.
 5. Every subsequent visual-bearing PR must state which RCV IDs are impacted, include `before/after` capture evidence or an explicit **NOT CAPTURED / REVIEW PENDING** waiver, and preserve story, combat, physics, saves and release gates.
 

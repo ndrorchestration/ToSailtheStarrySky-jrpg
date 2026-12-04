@@ -60,7 +60,7 @@ is not evidence that this branch has compiled or rendered.
 - **Party lock:** Ender → Ionia → Lyra → Reson → Aepex. Three active combat members planned. Party resonance is story energy, not automatic combat magic.
 - **Five Lights:** Ender/Spirit, Ionia/Earth, Lyra/Water, Reson/Fire, Aepex/Air are narrative affinities, not mandatory magic classes.
 - **Game systems:** Preserve deterministic, transactional combat semantics and data-driven stats, costs and skills. Define UE native serialization IDs and versioned save migrations before replacing Godot saves.
-- **Ship/world:** The four player-facing Aureate Wake configuration names are **Skybourne, Seabourne, Submersible, Starbourne**. The early code may retain older enum identifiers for backward serialization. Starbourne remains fail-closed; ship form transitions, hydrofoils and rotating geodesic bridge/living quarters are independently gated visual/physics review prototypes. Planet and moon traversal are future milestones.
+- **Ship/world:** Vessel transitions and presentation remain independently gated visual/physics review prototypes. Unreleased capability specifications and access conditions are maintained in authorized private development records; no reveal, native art or production acceptance is implied.
 - **Quality:** Prioritize creator-approved cinematic art with documented budget and performance targets. A technical compile or frame capture is not art approval.
 
 ## Next admission step — actually playable Prelude
