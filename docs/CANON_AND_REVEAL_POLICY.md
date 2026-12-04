@@ -4,6 +4,10 @@
 
 **2026-11-02 authority reconciliation:** This public-safe policy follows the creator's Unreal-first and Ionia-before-Lyra decisions. The older browser/Godot Lyra-first scene and any text claiming First Wake is already Chapter 1 are historical observations or errors, not active playable/canon instructions. Current source work is [draft integrated PR #713](https://github.com/ndrorchestration/ToSailtheStarrySky-jrpg/pull/713), not merged. See [native integration gate](../unreal/Docs/INTEGRATION_GATE_2026-11-02.md) before accepting any Chapter 1 gameplay claim.
 
+## Creator positioning update — 2026-12-03
+
+**Story-driven science-fantasy JRPG** is the current genre designation. Solarpunk is historical positioning rather than a binding genre or aesthetic requirement. Existing story, character and ship canon, magic/technology rules, reveal limits and gameplay acceptance gates are unchanged. See [the visual bible](VISUAL_BIBLE.md) and [agent authority](../AGENTS.md).
+
 ## Creator-established foundations
 
 - Official game title: **To Sail the Starry Sky** (creator decision 2026-10-23). *Aetherwake* may still describe historical work and in-world aether phenomena. **First Wake** is the opening prelude; **Splashdown marks the beginning of Chapter 1, Act 1**. This stage boundary is a creator direction, not proof of implemented gameplay.
