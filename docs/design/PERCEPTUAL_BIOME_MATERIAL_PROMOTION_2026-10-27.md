@@ -1,5 +1,7 @@
 # Perceptual terrain materials — prototype-to-production admission (2026-10-27)
 
+> **Current authority — 2026-12-03:** Historical Godot proposal and evidence below are retained for provenance. Unreal Engine 5.8.4 is the forward engine; the current creative identity is story-driven science-fantasy JRPG. Reuse transferable material principles only after current native admission. Preserve established palette, material legibility and realistic-cinematic quality gates; no solarpunk genre requirement or automatic art promotion.
+
 **Decision class:** PROPOSED INTEGRATION / DOCUMENTATION ONLY. **Code status:** no production material adapter, playable planetary biome, weather-surface gameplay, new canon geography, or runtime migration implemented by this review. The main branch remains the historical JS baseline, while Godot 4.7.2/GDScript is the selected forward engine. All cited studies are **draft and unmerged**. Creator art acceptance, Windows target-GPU performance, production streaming and release are **OPEN**.
 
 ## 1. What is actually transferable now
