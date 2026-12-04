@@ -1,10 +1,18 @@
 # To Sail the Starry Sky
 
-*A solarpunk sky-fantasy JRPG in independent, AI-assisted development.*
+**An independent, story-driven science-fantasy JRPG in early development.**
 
-Explore a luminous world, join the crew of the dragonfly-inspired airship *Aureate Wake*, and discover a story of curiosity, companionship and resonance. The game combines authored character progression, cinematic exploration and command-based combat.
+Follow Ender, a young adventurer whose search for opportunity leads him aboard the *Aureate Wake*, an extraordinary dragonfly-inspired airship. What begins as a journey into unfamiliar territory gradually unfolds into an adventure of discovery, companionship and mysteries reaching far beyond the horizon.
 
-**Development status — December 3, 2026:** Pre-alpha. The active engine is **Unreal Engine 5.8.4 (C++/Blueprints)**. The current milestone is **First Wake**, the opening vertical slice and prelude to Chapter 1. This public repository is a development record, not an approved game release.
+Drawing inspiration from classic JRPGs, the game aims to bring together cinematic storytelling, atmospheric exploration, party-based Active Time Battle combat, meaningful character progression and a world where magic and technology coexist.
+
+At its heart, To Sail the Starry Sky is about curiosity, connection and discovering what we are capable of becoming.
+
+## A journey in development
+
+**Early pre-alpha · Unreal Engine 5.8.4 · Independent development**
+
+The current focus is **First Wake**, the opening prelude and vertical slice. The game is being developed through a human-directed, AI-assisted creative and engineering process. Its systems, characters, environments and artistic presentation are still evolving; intended features are not promises of finished gameplay. There is no approved native release.
 
 ## Current development direction
 
@@ -38,9 +46,12 @@ Local candidate observations above are summarized from internal development reco
 - [Visual direction](docs/VISUAL_BIBLE.md)
 - [Open implementation reviews](https://github.com/ndrorchestration/ToSailtheStarrySky-jrpg/pulls)
 
-The older Godot, browser and Aetherwake builds remain valuable historical references, not forward-development targets or current player releases. The following dated records and legacy developer instructions are preserved for provenance. Where present-tense historical wording conflicts with the current overview or agent authority, the current Unreal-first direction governs.
+The older Godot, browser and Aetherwake builds remain valuable historical references, not forward-development targets or current player releases. The following dated records and legacy developer instructions are preserved for provenance. Where present-tense historical wording conflicts with the current overview or agent authority, the current Unreal-first science-fantasy direction governs. Earlier solarpunk branding is historical.
 
 ## Historical development records and preserved browser reference
+
+<details>
+<summary>Expand historical integration receipts, legacy browser instructions and package provenance</summary>
 
 > **November 5 integration:** The Unreal development baseline and its remaining playability limits are recorded in [the integration status](unreal/Docs/MAIN_INTEGRATION_2026_11_05.md). Dated draft-only statements below remain historical; source integration does not approve final visuals or a release.
 
@@ -332,3 +343,5 @@ Historical **Aetherwake-branded** package filenames remain part of the current d
 If Windows Defender flags an executable, do not whitelist or bypass it. Record the exact detection name and SHA-256 so the artifact can be audited.
 
 See `docs/DESKTOP_BUILD.md` for the canonical packaging and verification contract.
+
+</details>
