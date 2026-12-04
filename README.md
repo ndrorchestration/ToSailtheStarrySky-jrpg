@@ -1,5 +1,47 @@
 # To Sail the Starry Sky
 
+*A solarpunk sky-fantasy JRPG in independent, AI-assisted development.*
+
+Explore a luminous world, join the crew of the dragonfly-inspired airship *Aureate Wake*, and discover a story of curiosity, companionship and resonance. The game combines authored character progression, cinematic exploration and command-based combat.
+
+**Development status — December 3, 2026:** Pre-alpha. The active engine is **Unreal Engine 5.8.4 (C++/Blueprints)**. The current milestone is **First Wake**, the opening vertical slice and prelude to Chapter 1. This public repository is a development record, not an approved game release.
+
+## Current development direction
+
+- **Exploration:** grounded character movement, environmental interaction, authored cinematic-to-gameplay transitions and a coherent world.
+- **Combat:** cinematic, command-based Active Time Battle (ATB), with stat/formula-based action resolution, party cooperation and planned personal and team combat resources. The historical browser combat implementation is not the current ATB implementation.
+- **Characters:** five authored protagonists with a gradually expanding party. Character presentation, animation and recruitment remain subject to native gameplay and artistic acceptance.
+- **Visuals:** realistic-cinematic lighting, readable terrain and silhouettes, atmospheric depth and a physically convincing airship environment.
+- **Development approach:** incremental integration, exact-candidate verification, preservation of earlier evidence and human review before release.
+
+## First Wake — current milestone
+
+| Area | December 3 status |
+|---|---|
+| Ender movement and animation | Native review work exists; see [#888](https://github.com/ndrorchestration/ToSailtheStarrySky-jrpg/pull/888) and the later [directional locomotion investigation #895](https://github.com/ndrorchestration/ToSailtheStarrySky-jrpg/pull/895). Final character and animation acceptance remains open. |
+| Opening cinematic | [Narration director #896](https://github.com/ndrorchestration/ToSailtheStarrySky-jrpg/pull/896) and [timing/caption tooling #899](https://github.com/ndrorchestration/ToSailtheStarrySky-jrpg/pull/899) are review work, not an approved finished cinematic. |
+| Campaign traversal | A separate local December 3 graphical review witnessed movement, interactions, boarding, engineering checks and four of five ordered travel boundaries. Remote input/focus prevented completion of the next objective; 22 game-window captures were retained locally. Full player acceptance remains open. |
+| Combat | A separate local campaign candidate has 43 passing registered native automation results for its tested binary. This does not establish full ATB encounter entry, victory, return or reward settlement in the latest integrated graphical session. |
+| Shoreline presentation | A separate local fixed-camera comparison captured six frames across three exposure settings. The selected correction was prepared for the campaign review, but the latest traversal did not reach its activation point. Final lighting and combat-camera acceptance remain open. |
+| Progression | [Level 1 stat and progression review #659](https://github.com/ndrorchestration/ToSailtheStarrySky-jrpg/pull/659) remains distinct from accepted campaign progression. |
+| Release | No approved native Windows installer, completed vertical slice or production release is claimed. |
+
+Local candidate observations above are summarized from internal development records; the local artifacts are not represented as public Git commits, and their test results do not transfer to the default branch or other candidates. The latest graphical review was partial, not a complete player playthrough. No private source or unpublished assets are included by this documentation update.
+
+**Next milestone:** demonstrate an uninterrupted, earned First Wake route, including the integrated combat transition and safe return to exploration; resolve visual and input issues; verify persistence and progression separately; obtain creator gameplay and visual acceptance.
+
+## Repository guide
+
+- [Unreal integration baseline](unreal/Docs/MAIN_INTEGRATION_2026_11_05.md)
+- [Development and contribution authority](AGENTS.md)
+- [Production verification matrix](unreal/Docs/PRODUCTION_VERIFICATION_MATRIX.md)
+- [Visual direction](docs/VISUAL_BIBLE.md)
+- [Open implementation reviews](https://github.com/ndrorchestration/ToSailtheStarrySky-jrpg/pulls)
+
+The older Godot, browser and Aetherwake builds remain valuable historical references, not forward-development targets or current player releases. The following dated records and legacy developer instructions are preserved for provenance. Where present-tense historical wording conflicts with the current overview or agent authority, the current Unreal-first direction governs.
+
+## Historical development records and preserved browser reference
+
 > **November 5 integration:** The Unreal development baseline and its remaining playability limits are recorded in [the integration status](unreal/Docs/MAIN_INTEGRATION_2026_11_05.md). Dated draft-only statements below remain historical; source integration does not approve final visuals or a release.
 
 **LATEST PINNED UE 5.8.4 NATIVE RESULT (2026-11-02):** Draft #713 commit `e3e3ff5f349c98b2051a18a5f0c3db6097af8040` **passed Win64 Editor compilation and 25/25 actual registered native automation tests**. The real JSON has 25 unique Success entries, 0 failed/NotRun; the isolated review worktree was clean after the run and `Verify-Unreal.ps1` exited 0. Report SHA-256 `243ad1eedaa344cd52dd4a3380e59cbef34fcfcd3e39c61cc1307195921733a5`. In this **disposable** checkout only, read-only attributes prevented Unreal from rewriting tracked `DefaultEngine.ini` and `DefaultInput.ini`. An earlier unprotected run's dirty-config/token evidence is still preserved, not erased. **This native receipt is only for the exact tested SHA; later documentation revisions require their own verification.** The **13 interactive PIE scenarios, genuine seawater/flotation, Splashdown, art approval, packaged installer and release are NOT TESTED/NOT AUTHORIZED**. See [exact-head gate](unreal/Docs/INTEGRATION_GATE_2026-11-02.md). No save schema, engine dependency, main-branch, art or Starbourne promotion occurred.
