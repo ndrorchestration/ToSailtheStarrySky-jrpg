@@ -60,7 +60,7 @@ The older Godot, browser and Aetherwake builds remain valuable historical refere
 
 > **Combined review candidate — November 2, 2026:** [Draft PR #713](https://github.com/ndrorchestration/ToSailtheStarrySky-jrpg/pull/713) layers the scoped root engine/Level 1 authority, dependency governance and First Wake V2 review work without merging protected main or approving gameplay. Follow [the exact-head integration checklist](unreal/Docs/INTEGRATION_GATE_2026-11-02.md); no native 25/25 or P01–P13 PIE acceptance has been completed at the combined revision.
 
-> **Current story/review authority — November 2, 2026:** Joining order is **Ender → Ionia → Lyra → Reson → Aepex**. **First Wake** is the opening prelude and **Splashdown** begins Chapter 1, Act 1. The seven-marker Unreal Prelude map and review save facilities do not prove launch, flotation, Splashdown or Lyra recruitment playable. A story-only save must not overwrite existing party-bearing, unsupported or unreadable saves. See [canon policy](docs/CANON_AND_REVEAL_POLICY.md), [agent handoff](docs/AGENT_HANDOFF_INDEX.md), and [integrated Unreal review gate](unreal/Docs/INTEGRATION_GATE_2026-11-02.md). This is unmerged draft work and not a production release.
+> **Current story/review authority — November 2, 2026:** The approved opening sequence and stage boundaries are maintained in authorized private records. Review maps and saves do not prove full player-facing acceptance. A story-only save must not overwrite party-bearing, unsupported or unreadable saves. See [canon policy](docs/CANON_AND_REVEAL_POLICY.md), [agent handoff](docs/AGENT_HANDOFF_INDEX.md), and [integrated Unreal review gate](unreal/Docs/INTEGRATION_GATE_2026-11-02.md). Dated draft evidence does not establish a production release.
 >
 > **Current forward-engine authority — November 2, 2026 (REVIEW-ONLY):** The creator directs new development in **Unreal Engine 5.8.4 (C++/Blueprints), NOT Godot**. [Root agent instructions in this draft](AGENTS.md) describe the superseding engine decision. The October 24–28 Godot-forward notes below are dated *historical* positions and evidence, not current instructions. Existing Godot and Aetherwake/browser releases are preserved as references; they do not establish an Unreal production release. This update is on unmerged [authority draft #657](https://github.com/ndrorchestration/ToSailtheStarrySky-jrpg/pull/657), **not** on protected main.
 >
@@ -70,9 +70,9 @@ The older Godot, browser and Aetherwake builds remain valuable historical refere
 >
 > **Documentation/dependency review:** [#711](https://github.com/ndrorchestration/ToSailtheStarrySky-jrpg/pull/711) owns the independent Unreal dependency/authority consolidation, while [#712](https://github.com/ndrorchestration/ToSailtheStarrySky-jrpg/pull/712) contains a branch-local no-install declaration checker. These are separate, unmerged baselines. If the Unreal workstation is offline, record native verification as **NOT TESTED**, not PASS.
 
-> **Latest native graphical QA (2026-10-28):** A pinned clean Windows Godot 4.7.2 source (`4d2ec5fb`) passed native import, five bounded Chapter 1 headless regression scripts and a nine-frame 960×640 OpenGL capture. **Critical distinction:** the inspected Chapter 1 review scene still starts with Ender + Lyra and marks Ionia-first as an optional prototype; it is not the accepted canonical default. Rendered UI overlaps and older character presentation also remain. [Exact evidence and blockers](docs/CHAPTER_1_NATIVE_INTEGRATION_AUDIT_2026-10-28.md). No human chapter completion, creator visual approval or installer security acceptance was established.
+> **Latest native graphical QA (2026-10-28):** A pinned clean Windows Godot 4.7.2 source (`4d2ec5fb`) passed native import, five bounded Chapter 1 headless regression scripts and a nine-frame 960×640 OpenGL capture. **Critical distinction:** the inspected legacy review scene uses a superseded opening route; it is not the accepted canonical default. Rendered UI overlaps and older character presentation also remain. [Exact evidence and blockers](docs/CHAPTER_1_NATIVE_INTEGRATION_AUDIT_2026-10-28.md). No human chapter completion, creator visual approval or installer security acceptance was established.
 
-> **Historical project orientation — October 28, 2026 (superseded November 1):** Native **Godot 4.7.2 / GDScript** was then designated the forward production target for the cinematic Chapter 1 JRPG. The main-branch browser/p5.js material below is **historical reference and compatibility documentation**, not the current Godot player guide or proof of a released Chapter 1. Native First Wake development uses an **Ionia-first** opening; the older Lyra-first sequence described below remains browser-era provenance until explicitly reconciled.
+> **Historical project orientation — October 28, 2026 (superseded November 1):** Native **Godot 4.7.2 / GDScript** was then designated the forward production target for the cinematic Chapter 1 JRPG. The main-branch browser/p5.js material below is **historical reference and compatibility documentation**, not the current Godot player guide or proof of a released Chapter 1. The creator-controlled opening is maintained privately; older sequences remain historical reference only.
 >
 > **Chapter 1 schedule:** [Solo beta roadmap](docs/CHAPTER_1_BETA_ROADMAP.md) — integration by Nov 30, 2026; feature-complete alpha by Mar 31, 2027; **planning beta target May 31, 2027**, with June–August contingency. Dates are goals, not verified delivery promises. 
 >
@@ -96,8 +96,8 @@ The current repository contains a playable vertical-slice prototype plus an acti
 
 - **Stage:** late prototype / pre-alpha
 - **Playable baseline:** boot → First Wake opening → world exploration → dialogue/quest systems → combat
-- **Target roster:** 5 authored playable protagonists — Ender, Lyra, Ionia, Reson, Aepex
-- **Combat party target:** supports 1–5 active authored protagonists, growing through recruitment; **HISTORICAL browser-era behavior (not current canon)** began with Ender alone and added Lyra first; the creator's current Unreal-first story explicitly recruits **Ionia before Lyra**, with **Splashdown beginning Chapter 1, Act 1**
+- **Target roster:** an expanding authored party
+- **Combat party target:** supports an expanding active party; **HISTORICAL browser-era behavior (not current canon)** differs from the privately maintained current story
 - **Current migration:** smoke-green persistent roster, effect vocabulary/resolver contracts, centralized transactional use eligibility, reachable level-gated progression, and corrected secondary-action state; higher-order effect semantics remain separate gates
 
 See `SPEC.md` for the implementation/target split and `docs/DEVELOPMENT.md` for source-of-truth and verification rules.
@@ -190,9 +190,9 @@ Persistent progression belongs to the five-character roster. The target combat/m
 The development runtime now has the first persistent party-state layer:
 
 - `modules/party-state.js` owns exactly five stable roster identities: `ender`, `lyra`, `ionia`, `reson`, and `aepex`;
-- `ACTIVE_PARTY` is validated for 1–5 direct references into `ROSTER`; First Wake now begins with Ender alone, recruits Lyra at Sequence 06, and brings Ionia officially into the early storm/shield sequence;
+- `ACTIVE_PARTY` is validated for 1–5 direct references into `ROSTER`; legacy party references and scripted recruitment are historical;
 - `world.player`, `ROSTER[0]`, and `ACTIVE_PARTY[0]` are the same object, so combat write-back updates the canonical lead record;
-- the preserved character-creation flow still creates two player-named prototype companions and prototype jobs, then adapts them into the Lyra/Ionia roster slots;
+- the preserved character-creation flow still creates two player-named prototype companions and prototype jobs, then adapts them into legacy roster slots;
 - Reson and Aepex are identity-only runtime shells until authored onboarding/mechanics are migrated;
 - full authored five-character simultaneous combat is **not** enabled yet; the architecture now permits 1–5 active members while authored recruitment/onboarding is migrated.
 
