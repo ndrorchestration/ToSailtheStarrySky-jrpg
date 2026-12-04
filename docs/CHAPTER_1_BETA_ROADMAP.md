@@ -28,7 +28,7 @@ The repository contains historical browser/p5.js and Godot/GDScript preservation
 | 2027-06-01 through 2027-08-31 | Contingency | Extend only on evidence of unmet gates; do not silently lower beta quality bar |
 
 ## Scope and effort assumptions
-Baseline 15–25 focused solo hours weekly, with a 20-hour planning scenario, approximately 70% effective productive capacity after coordination, investigation and rework. These are assumptions, not observed velocity. Scope prioritizes the complete Chapter 1 hero route, not production completion of the entire planetary globe, Moon Bridge or submersible traversal. Preserve underlying data/contracts for later expansion. AI-generated code and art studies do not count as accepted playable production until integrated and tested.
+Baseline 15–25 focused solo hours weekly, with a 20-hour planning scenario, approximately 70% effective productive capacity after coordination, investigation and rework. These are assumptions, not observed velocity. Scope prioritizes the complete Chapter 1 hero route, not production completion of the entire planetary globe or other unreleased traversal systems. Preserve underlying data/contracts for later expansion. AI-generated code and art studies do not count as accepted playable production until integrated and tested.
 
 ## Beta acceptance checklist
 - [ ] Complete Chapter 1 narrative start-to-finish without developer commands
