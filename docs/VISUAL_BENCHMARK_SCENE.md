@@ -10,7 +10,7 @@ Ender stands beside the Dragonfly at a high floating-island dock at dusk.
 The scene should immediately communicate:
 
 - enormous vertical scale;
-- a lived-in solarpunk settlement;
+- a lived-in science-fantasy settlement with coherent regional materials and technology (creator positioning, 2026-12-03);
 - a small but unusually capable airship;
 - active wind and weather;
 - aetheric technology embedded into an organic world;

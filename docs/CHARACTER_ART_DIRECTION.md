@@ -6,7 +6,7 @@ This document mirrors the canonical Notion character dossiers for implementation
 
 ## Shared art direction
 
-The five protagonists should read as one coherent party: compact heroic proportions, painterly/illustrative portrait treatment, simplified but distinctive costumes, strong silhouettes, warm fantasy-material rendering, and Aetherwake's solarpunk/aether-tech identity. Final Fantasy Tactics is an art-direction reference for proportion/readability/material warmth, not a character-copying target.
+The five protagonists should read as one coherent party: compact heroic proportions, painterly/illustrative portrait treatment, simplified but distinctive costumes, strong silhouettes, warm fantasy-material rendering, and To Sail the Starry Sky's science-fantasy and aether-tech identity (creator positioning, 2026-12-03). Final Fantasy Tactics is an art-direction reference for proportion/readability/material warmth, not a character-copying target.
 
 Hair color, eye color, ethnicity, and exact costume remain open art-direction decisions unless later creator canon fixes them.
 

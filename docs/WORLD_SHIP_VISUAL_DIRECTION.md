@@ -4,7 +4,7 @@
 
 ## The visual promise
 
-**Premium, distinctive solarpunk science-fantasy JRPG:** epic skies, compassionate human-scale detail, luminous ocean/atmospheric horizons, excellent environmental composition, handcrafted wood/brass/rootwood/cloth/glass/aethercraft, legible grounded characters, and a ship that reads as a home. Avoid all-placeholder geometry, undifferentiated neon, clinical mockups, flat empty sky, visual-only terrain without walkable correspondence, and screenshots that rely on labels to convey wonder.
+**Distinctive cinematic science-fantasy JRPG (creator positioning, 2026-12-03):** epic skies, compassionate human-scale detail, luminous ocean/atmospheric horizons, excellent environmental composition, handcrafted wood/brass/rootwood/cloth/glass/aethercraft, legible grounded characters, and a ship that reads as a home. Avoid all-placeholder geometry, undifferentiated neon, clinical mockups, flat empty sky, visual-only terrain without walkable correspondence, and screenshots that rely on labels to convey wonder.
 
 Palette hierarchy already exists in VISUAL_BIBLE: deep navy/violet shade, Scioto sky blue, selective solar teal, parchment ivory, rust/copper/amber, soil/bark/moss, rare bioluminescent greens, silver-blue Ender magic. Preserve materials and selective saturation rather than blanket glow.
 
@@ -14,7 +14,7 @@ Palette hierarchy already exists in VISUAL_BIBLE: deep navy/violet shade, Scioto
 - Suggested surface hierarchy: ocean depths, reefs/shelves/coasts, wetlands/river mouths, forests, deserts/steppes, mountains, polar ice, inhabited archipelagos; environmental placement tied to latitude/weather/altitude rather than random decorative colored patches.
 - Distinguish **subsurface / surface / low sky / high sky / upper sky**. Distinct camera height, cloud and weather density, floating-mass silhouettes, local movement and late travel changes should make altitude meaningful.
 - **Prototype-only:** reference radius 6371 km and approximately 30/70 land/ocean ratio are test/visual targets, **not locked planet radius, accepted geography, climates or canon terrain atlas**.
-- Performance architecture: Godot spherical/geodesic math, streamed terrain/chunks with LOD and capped budgets, robust polar/wrap traversal, render-horizon culling, chart fog-of-discovery and persistent coordinates. A checked Python/JS model is not equivalent to a native high-fidelity rendered world.
+- Performance architecture: engine-independent spherical/geodesic math, streamed terrain/chunks with LOD and capped budgets, robust polar/wrap traversal, render-horizon culling, chart fog-of-discovery and persistent coordinates. A checked Python/JS model is not equivalent to a native high-fidelity rendered world.
 
 ## Dragonfly / Aureate Wake — identity and scale
 
@@ -34,6 +34,6 @@ Ship may travel by free flight, normal regional lanes and eventually more advanc
 
 ## Native acceptance
 
-Use **Godot 4.7.2 GDScript**, Forward+ for high-fidelity desktop testing and separately verified Compatibility fallback where required; Blender-authored geometry/materials preferred over permanent primitive proxies. Real screenshots must come from actual native Godot, not an offline CPU illustration. Test orbital/local/ground/ship views; lighting, shader compilation, controls, target FPS/VRAM, chart-to-world state, actor scale/landings/collision, and creator review independently.
+Use **Unreal Engine 5.8.4 (C++/Blueprints)** for forward native development and high-fidelity desktop testing; the earlier Godot Forward+ and Compatibility studies remain historical evidence and portable references only. Blender-authored geometry/materials are preferred over permanent primitive proxies. Current native visual acceptance requires actual Unreal captures, not an offline CPU illustration. Test orbital/local/ground/ship views; lighting, shader compilation, controls, target FPS/VRAM, chart-to-world state, actor scale/landings/collision, and creator review independently.
 
 See [world geography Notion](https://app.notion.com/p/3ebf5bad238b8154a273e3096e98ed44), [Dragonfly Notion](https://app.notion.com/p/3e1f5bad238b8179a30af8a9520d0f07), [ship as home](https://app.notion.com/p/3e2f5bad238b8192a704f3ccb2b552c2), [cinematic planetary plan](https://app.notion.com/p/402f5bad238b81d3b96ef7b8641dd372), [planetary requirements #348](https://github.com/ndrorchestration/ToSailtheStarrySky-jrpg/issues/348), and [Godot visual quality #350](https://github.com/ndrorchestration/ToSailtheStarrySky-jrpg/issues/350).
