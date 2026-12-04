@@ -4,7 +4,7 @@
 
 ## The visual promise
 
-**Premium, distinctive solarpunk science-fantasy JRPG:** epic skies, compassionate human-scale detail, luminous ocean/atmospheric horizons, excellent environmental composition, handcrafted wood/brass/rootwood/cloth/glass/aethercraft, legible grounded characters, and a ship that reads as a home. Avoid all-placeholder geometry, undifferentiated neon, clinical mockups, flat empty sky, visual-only terrain without walkable correspondence, and screenshots that rely on labels to convey wonder.
+**Distinctive cinematic science-fantasy JRPG (creator positioning, 2026-12-03):** epic skies, compassionate human-scale detail, luminous ocean/atmospheric horizons, excellent environmental composition, handcrafted wood/brass/rootwood/cloth/glass/aethercraft, legible grounded characters, and a ship that reads as a home. Avoid all-placeholder geometry, undifferentiated neon, clinical mockups, flat empty sky, visual-only terrain without walkable correspondence, and screenshots that rely on labels to convey wonder.
 
 Palette hierarchy already exists in VISUAL_BIBLE: deep navy/violet shade, Scioto sky blue, selective solar teal, parchment ivory, rust/copper/amber, soil/bark/moss, rare bioluminescent greens, silver-blue Ender magic. Preserve materials and selective saturation rather than blanket glow.
 
