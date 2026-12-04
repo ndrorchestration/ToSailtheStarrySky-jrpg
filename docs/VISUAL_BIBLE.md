@@ -1,5 +1,7 @@
 # Aetherwake Visual Bible
 
+> **Creator positioning update — 2026-12-03:** To Sail the Starry Sky is a story-driven science-fantasy JRPG. Its visual language is luminous, cinematic, atmospheric, celestial and technologically imaginative. Earlier solarpunk and pixel-art framing is historical; retain compatible palette, material hierarchy, nature-inspired engineering, creator-locked art and Unreal realistic-cinematic quality gates. This is not a visual redesign or acceptance decision. Current engine: Unreal Engine 5.8.4.
+
 > **Observed native review gap (2026-10-28):** Three of nine genuine Godot 4.7.2 Windows 960×640 Chapter 1 frames at pinned SHA `4d2ec5fb` were visually inspected. HUD/overlay labels occlude artwork/text, sprites remain uneven in quality, and historical `AETHERWAKE / FIRST WAKE` branding appears. These are **unapproved prototype frames**, not benchmarks for final cinematic fidelity. The creator-approved Five Lights references remain the art authority. [QA detail](CHAPTER_1_NATIVE_INTEGRATION_AUDIT_2026-10-28.md).
 
 > **2026-10-25 authority update:** The player-facing title is **To Sail the Starry Sky** (Aetherwake is the historical/in-world identifier). Forward implementation uses **Godot 4.7.2 / GDScript**. Preserve the established visual thesis below. For newer creator-specific character locks, planetary fidelity, Dragonfly scale, and physical world grounding read [CHARACTER_AND_ART_AUTHORITY.md](CHARACTER_AND_ART_AUTHORITY.md), [WORLD_SHIP_VISUAL_DIRECTION.md](WORLD_SHIP_VISUAL_DIRECTION.md) and [AGENT_HANDOFF_INDEX.md](AGENT_HANDOFF_INDEX.md); historical statements about open eye/hair/outfit traits or engine strategy may be superseded.
@@ -9,7 +11,7 @@ Scope: project-wide visual language for gameplay, UI, magic, cinematics, environ
 
 ## 1. Visual thesis
 
-Aetherwake should look like the idealized memory of a late-16/32-bit JRPG reconstructed with modern lighting, atmospheric depth, cinematic composition, responsive animation, and a strong solarpunk sky-fantasy identity.
+Aetherwake should look like the idealized memory of a late-16/32-bit JRPG reconstructed with modern lighting, atmospheric depth, cinematic composition, responsive animation, and a distinctive science-fantasy identity.
 
 The goal is not literal retro simulation and not generic HD-2D imitation. The game must remain recognizably pixel-authored while using modern presentation techniques where they materially improve depth, drama, legibility, or atmosphere.
 
@@ -17,7 +19,7 @@ A screenshot with the logo removed should still be recognizable as Aetherwake.
 
 ## 2. Core identity
 
-Primary visual idea: **Solarpunk Sky Fantasy**.
+Primary visual idea: **Luminous cinematic science fantasy**.
 
 Recurring signatures:
 
