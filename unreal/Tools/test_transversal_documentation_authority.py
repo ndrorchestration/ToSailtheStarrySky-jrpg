@@ -16,18 +16,18 @@ def read(path):
 
 
 def check_canon(canon: str):
+    """Check public policy, not the underlying restricted narrative."""
     required = (
-        "**Ender, Ionia, Lyra, Reson, Aepex**, joined through the story in that order",
-        "Splashdown marks the beginning of Chapter 1, Act 1",
-        "Unreal-first",
+        "Public-safe policy; not the full narrative specification.",
+        "Unreal Engine",
+        "Keep full creator-controlled canon and unreleased implementation in authorized private custody.",
+        "Creator approval of the relevant disclosure scope is required.",
+        "Public testing is a separate decision.",
+        "Preserve existing safety, save, acceptance and licensing gates.",
     )
     for value in required:
         if value not in canon:
-            raise ValueError("Creator's current Ionia-first/Prelude canon not reconciled: " + value)
-    if "**Ender, Lyra, Ionia, Reson, Aepex**, joined through the story in that order" in canon:
-        raise ValueError("Historical Lyra-first order incorrectly promoted as current canon")
-    if "**First Wake** is Chapter I." in canon:
-        raise ValueError("First Wake/Chapter 1 stage boundary has regressed")
+            raise ValueError("Public disclosure authority missing required policy marker: " + value)
 
 
 def check_paths(files: dict):
@@ -56,15 +56,15 @@ def check_paths(files: dict):
             raise ValueError("Native First Wake input mapping missing or duplicated: " + mapping)
 
     for label, body, tokens in [
-        ("AGENTS", agents, ["Unreal Engine 5.8.4", "Splashdown is the beginning of Chapter 1, Act 1",
-                            "Ionia-before-Lyra"]),
-        ("Root README", root, ["Current story/review authority", "Ionia → Lyra",
-                               "Splashdown", "HISTORICAL browser-era behavior"]),
-        ("Agent routing", handoff, ["CURRENT UNREAL-FIRST ROUTING", "Ionia joins before Lyra",
+        ("AGENTS", agents, ["Unreal Engine 5.8.4", "Default to private",
+                            "creator-controlled"]),
+        ("Root README", root, ["Current story/review authority", "authorized private",
+                               "HISTORICAL browser-era behavior"]),
+        ("Agent routing", handoff, ["CURRENT UNREAL-FIRST ROUTING", "authorized private",
                                    "../unreal/Docs/INTEGRATION_GATE_2026-11-02.md"]),
         ("Roadmap", roadmap, ["ACTIVE ENGINE & STAGE OVERRIDE", "Unreal Engine 5.8.4",
-                             "Splashdown begins Chapter 1, Act 1", "provisional planning targets"]),
-        ("Notion index", notion, ["2026-11-02 cross-system reconciliation", "Ionia → Lyra",
+                             "authorized private", "provisional planning targets"]),
+        ("Notion index", notion, ["2026-11-02 cross-system reconciliation", "authorized private",
                                  "40bf5bad238b81e3a3b0e0cbfa61ec6d",
                                  "3e2f5bad238b813cae95ee61e4b517cc",
                                  "3ecf5bad238b8128ab03e72edf1482de"]),
@@ -143,17 +143,18 @@ class TransversalAuthorityTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Production matrix"):
             check_paths(copies)
 
-    def test_negative_wrong_recruitment_order(self):
+    def test_negative_private_canon_authority_removed(self):
         wrong = self.files["docs/CANON_AND_REVEAL_POLICY.md"].replace(
-            "**Ender, Ionia, Lyra, Reson, Aepex**, joined through the story in that order",
-            "**Ender, Lyra, Ionia, Reson, Aepex**, joined through the story in that order")
-        with self.assertRaisesRegex(ValueError, "current Ionia-first"):
+            "Keep full creator-controlled canon and unreleased implementation in authorized private custody.",
+            "Publish all narrative details.")
+        with self.assertRaisesRegex(ValueError, "Public disclosure authority"):
             check_canon(wrong)
 
-    def test_negative_old_chapter_boundary(self):
+    def test_negative_disclosure_approval_removed(self):
         wrong = self.files["docs/CANON_AND_REVEAL_POLICY.md"].replace(
-            "Splashdown marks the beginning of Chapter 1, Act 1", "First Wake is Chapter I")
-        with self.assertRaisesRegex(ValueError, "current Ionia-first"):
+            "Creator approval of the relevant disclosure scope is required.",
+            "Internal testing grants publication permission.")
+        with self.assertRaisesRegex(ValueError, "Public disclosure authority"):
             check_canon(wrong)
 
     def test_negative_legacy_routing_promoted(self):
