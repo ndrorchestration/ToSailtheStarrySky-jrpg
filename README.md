@@ -24,6 +24,10 @@ The current focus is **First Wake**, the opening prelude and vertical slice. The
 
 ## First Wake — current milestone
 
+**December 8 scope update:** First Wake is a focused opening vertical slice, ending with the earned boarding of the Aureate Wake. The immediate development priority is a coherent, playable opening: exploration, initial combat and quest interactions, and a satisfying transition into the next chapter of the journey. Subsequent travel and ship-system development are outside this slice. Native integration and complete player acceptance are still in progress; no release or completed slice is claimed.
+
+### Historical December 3 development checkpoint
+
 | Area | December 3 status |
 |---|---|
 | Ender movement and animation | Native review work exists; see [#888](https://github.com/ndrorchestration/ToSailtheStarrySky-jrpg/pull/888) and the later [directional locomotion investigation #895](https://github.com/ndrorchestration/ToSailtheStarrySky-jrpg/pull/895). Final character and animation acceptance remains open. |
@@ -36,7 +40,7 @@ The current focus is **First Wake**, the opening prelude and vertical slice. The
 
 Local candidate observations above are summarized from internal development records; the local artifacts are not represented as public Git commits, and their test results do not transfer to the default branch or other candidates. The latest graphical review was partial, not a complete player playthrough. No private source or unpublished assets are included by this documentation update.
 
-**Next milestone:** demonstrate an uninterrupted, earned First Wake route, including the integrated combat transition and safe return to exploration; resolve visual and input issues; verify persistence and progression separately; obtain creator gameplay and visual acceptance.
+**Next milestone:** demonstrate the revised First Wake route from opening through earned boarding, including integrated introductory combat and safe return to exploration. Resolve material, terrain, interaction and input issues; verify persistence and progression separately; obtain creator gameplay and visual acceptance. December 3 observations above are historical evidence, not the revised slice acceptance criteria.
 
 ## Repository guide
 
