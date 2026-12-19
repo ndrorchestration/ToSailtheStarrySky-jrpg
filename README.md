@@ -17,16 +17,16 @@ The current focus is **First Wake**, the opening prelude and vertical slice. The
 ## Current development direction
 
 - **Exploration:** grounded character movement, environmental interaction, authored cinematic-to-gameplay transitions and a coherent world.
-- **Combat:** cinematic, command-based Active Time Battle (ATB), with stat/formula-based action resolution, party cooperation and planned personal and team combat resources. The historical browser combat implementation is not the current ATB implementation.
+- **Combat:** cinematic, command-based Active Time Battle (ATB), with stat/formula-based action resolution, party cooperation and personal Shine and party Synergy resources (development targets; integration and acceptance remain in progress). The historical browser combat implementation is not the current ATB implementation.
 - **Characters:** an authored cast with a gradually expanding party. Character presentation, animation and recruitment remain subject to native gameplay and artistic acceptance.
-- **Visuals:** realistic-cinematic lighting, readable terrain and silhouettes, atmospheric depth and a physically convincing airship environment.
+- **Visuals:** Starwoven 3D, a stylized JRPG visual direction emphasizing readable silhouettes, atmospheric environments and detail that follows player attention. Native asset and visual acceptance remain separate gates.
 - **Development approach:** incremental integration, exact-candidate verification, preservation of earlier evidence and human review before release.
 
 ## First Wake — current milestone
 
 **December 8 scope update:** First Wake is a focused opening vertical slice, ending with the earned boarding of the Aureate Wake. The immediate development priority is a coherent, playable opening: exploration, initial combat and quest interactions, and a satisfying transition into the next chapter of the journey. Subsequent travel and ship-system development are outside this slice. Native integration and complete player acceptance are still in progress; no release or completed slice is claimed.
 
-### Historical December 3 development checkpoint
+### Historical December 3 development checkpoint (not current implementation inventory)
 
 | Area | December 3 status |
 |---|---|
