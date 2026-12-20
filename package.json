@@ -26,8 +26,8 @@
   "js-flags": "--expose-gc",
   "chromium-args": "--disable-gpu-compositing --disable-gpu-rasterization",
   "devDependencies": {
-    "nw": "^0.116.0",
-    "nw-builder": "^4.5.0",
+    "nw": "^0.122.0",
+    "nw-builder": "^4.28.0",
     "playwright": "^1.63.0"
   },
   "private": true,
@@ -44,7 +44,7 @@
     "test:progression-reachability": "node tests/progression-reachability.test.js",
     "test:secondary-action": "node tests/secondary-action-contract.test.js",
     "test:magic-defs": "node tests/magic-defs-contract.test.js",
-    "package:windows": "npm run stage:desktop && nwbuild --mode=build --glob=false --platform=win --arch=x64 --version=0.116.0 --outDir=../aetherwake-dist --app.icon=.desktop-runtime/www/icon.ico .desktop-runtime",
+    "package:windows": "npm run stage:desktop && nwbuild --mode=build --glob=false --platform=win --arch=x64 --version=0.122.0 --outDir=../aetherwake-dist --app.icon=.desktop-runtime/www/icon.ico .desktop-runtime",
     "package:windows:clean": "npm run package:windows",
     "test:desktop-package": "node tests/desktop-package-contract.test.js",
     "test:magic-mastery": "node tests/magic-mastery-contract.test.js",
