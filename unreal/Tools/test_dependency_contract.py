@@ -57,7 +57,8 @@ class DependencyDeclarationContractTests(unittest.TestCase):
         self.assertFalse(check["runtime_build_executed"])
 
     def test_copy_matches_inventory(self):
-        self.assertEqual(validate(self.root)["legacy_package_count"], 4)
+        # 3 after nwjs@1.4.4 removal (PR #908; desktop packaging held, #293)
+        self.assertEqual(validate(self.root)["legacy_package_count"], 3)
 
     def test_engine_family_mismatch_refused(self):
         self.rewrite_json("unreal/ToSailTheStarrySky.uproject",
