@@ -30,9 +30,9 @@
     "release_hold": true,
     "role": "Historical browser/NW.js game and security-hold packaging; not forward Unreal gameplay.",
     "dev_dependencies": {
-      "nw": "^0.116.0",
+      "nw": "^0.122.0",
       "playwright": "^1.63.0",
-      "nw-builder": "^4.5.0"
+      "nw-builder": "^4.28.0"
     }
   },
   "policy": {
