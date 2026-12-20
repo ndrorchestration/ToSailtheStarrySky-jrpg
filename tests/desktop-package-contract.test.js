@@ -68,4 +68,14 @@ for (const forbidden of [
     'security hold violated: desktop workflow must not contain ' + forbidden);
 }
 
+
+// Current-source consumption (legacy-runtime-source-identity contract):
+// the present runtime is tosailthestarrysky.js; the held workflow must not
+// package, stage, or reference it while the #293 security hold stands.
+const currentSource = fs.readFileSync(
+  path.join(__dirname, '..', 'tosailthestarrysky.js'), 'utf8');
+assert(currentSource.includes('this.resolveTurn = function'),
+  'current runtime source tosailthestarrysky.js must be present and readable');
+assert(!workflow.includes('tosailthestarrysky.js'),
+  'security hold violated: desktop workflow must not package current source');
 console.log('desktop-package security-hold contract: PASS');
