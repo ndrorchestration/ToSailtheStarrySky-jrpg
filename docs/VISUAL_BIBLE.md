@@ -1,17 +1,19 @@
 # Aetherwake Visual Bible
 
+> **Current visual-direction status — 2026-12-21:** Starwoven 3D / Illustrated Cinematic 3D is the current approved naming and communication direction for To Sail the Starry Sky. The current translation and evidence owner is the private TSTSS Starwoven framework; this public file remains a historical/public-safe visual baseline. Its older Aetherwake and pixel-art language is retained for provenance and must not override current creator decisions. No native visual acceptance or production promotion is implied by this note.
+
 > **Creator positioning update — 2026-12-03:** To Sail the Starry Sky is a story-driven science-fantasy JRPG. Its visual language is luminous, cinematic, atmospheric, celestial and technologically imaginative. Earlier solarpunk and pixel-art framing is historical; retain compatible palette, material hierarchy, nature-inspired engineering, creator-locked art and Unreal realistic-cinematic quality gates. This is not a visual redesign or acceptance decision. Current engine: Unreal Engine 5.8.4.
 
 > **Observed native review gap (2026-10-28):** Three of nine genuine Godot 4.7.2 Windows 960×640 Chapter 1 frames at pinned SHA `4d2ec5fb` were visually inspected. HUD/overlay labels occlude artwork/text, sprites remain uneven in quality, and historical `AETHERWAKE / FIRST WAKE` branding appears. These are **unapproved prototype frames**, not benchmarks for final cinematic fidelity. The creator-approved Five Lights references remain the art authority. [QA detail](CHAPTER_1_NATIVE_INTEGRATION_AUDIT_2026-10-28.md).
 
 > **2026-10-25 authority update:** The player-facing title is **To Sail the Starry Sky** (Aetherwake is the historical/in-world identifier). Forward implementation at that date used **Godot 4.7.2 / GDScript** (historical; superseded by Unreal Engine 5.8.4). Preserve the established visual thesis below. For newer creator-specific character locks, planetary fidelity, Dragonfly scale, and physical world grounding read [CHARACTER_AND_ART_AUTHORITY.md](CHARACTER_AND_ART_AUTHORITY.md), [WORLD_SHIP_VISUAL_DIRECTION.md](WORLD_SHIP_VISUAL_DIRECTION.md) and [AGENT_HANDOFF_INDEX.md](AGENT_HANDOFF_INDEX.md); historical statements about open eye/hair/outfit traits or engine strategy may be superseded.
 
-Status: **CANONICAL VISUAL DIRECTION**
+Status: **PUBLIC-SAFE HISTORICAL VISUAL BASELINE; current translation is governed by current TSTSS records**
 Scope: project-wide visual language for gameplay, UI, magic, cinematics, environments, characters, the Dragonfly, and authored video clips.
 
 ## 1. Visual thesis
 
-Aetherwake should look like the idealized memory of a late-16/32-bit JRPG reconstructed with modern lighting, atmospheric depth, cinematic composition, responsive animation, and a distinctive science-fantasy identity.
+The historical Aetherwake baseline described below was intended as an idealized memory of a late-16/32-bit JRPG reconstructed with modern lighting, atmospheric depth, cinematic composition, responsive animation, and a distinctive science-fantasy identity.
 
 The goal is not literal retro simulation and not generic HD-2D imitation. The game must remain recognizably pixel-authored while using modern presentation techniques where they materially improve depth, drama, legibility, or atmosphere.
 
