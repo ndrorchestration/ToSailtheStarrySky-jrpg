@@ -1,5 +1,7 @@
 # To Sail the Starry Sky — Development Guide
 
+> **Current documentation boundary — 2026-12-21:** The public branch preserves browser-era and earlier integration records for provenance. Active forward development is To Sail the Starry Sky in Unreal Engine 5.8.4, with current evidence maintained in isolated candidates and private execution/acceptance records. The sections below that describe browser runtime, Godot history or older preview packaging are historical maintenance guidance unless explicitly marked otherwise. They do not establish current First Wake playability, native acceptance, or release status.
+
 > **Current engine authority (2026-11-01; documentation reconciled 2026-12-03):** New development targets **Unreal Engine 5.8.4 (C++/Blueprints)** under [AGENTS.md](../AGENTS.md). Godot and browser/NW.js are historical reference implementations, not forward gameplay targets. First Wake is the opening prelude; Splashdown begins Chapter 1, Act 1; the current joining order is Ender → Ionia → Lyra → Reson → Aepex. Follow [canon policy](CANON_AND_REVEAL_POLICY.md), [Unreal development](../unreal/README.md) and current exact-head acceptance evidence. The dated roadmap and legacy checks below are historical planning and verification references, not a current release or gameplay approval.
 
 > **Native graphical gate (2026-10-28):** Official Godot 4.7.2 imported pinned `4d2ec5fb` and passed five native tests plus nine genuine Windows 960×640 frames. Inspected frames show that the old Chapter 1 review scene is Lyra-first, while the revised Ionia-first opening is opt-in; it is *not* canonical default-entry acceptance. Visual HUD occlusions and prototype art remain; Windows installed-launch security and unassisted gameplay have not been demonstrated by these tests. [Detailed QA](CHAPTER_1_NATIVE_INTEGRATION_AUDIT_2026-10-28.md).
@@ -14,7 +16,7 @@ The dedicated smoke test validates the **checklist schema, priority count and ev
 
 ## Current stage
 
-Aetherwake is a late-prototype / pre-alpha project.
+The public branch contains a preserved browser baseline; active forward development is To Sail the Starry Sky in Unreal Engine 5.8.4 and remains early pre-alpha.
 
 The authoritative `main` line now contains the authored First Wake onboarding path, persistent `ROSTER[5]`, validated reference-based `ACTIVE_PARTY[1..5]`, the JRPG combat/formula and magic contract stack, open-sky navigation, live dialogue/shop/ledger paths, and fail-closed compatibility guards. The runtime baseline before the documentation-only reconciliation was `875503662d9a9cff64eb6ec1bbbeedbfcc3ccbe3`; documentation-only merges may advance protected `main` without changing player-runtime bytes. Preview 0.1 remediation/review candidate PR #250 is separately bound to exact head `46f50c581d992bf581bb6b6d7961a9421b8b779d`; do not project candidate-only changes onto `main` before merge.
 
