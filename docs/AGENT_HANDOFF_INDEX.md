@@ -1,6 +1,8 @@
 # Agent handoff — documentation routing
 
-> **Current routing — 2026-12-03:** Begin with [root agent authority](../AGENTS.md) and [current README](../README.md): story-driven science-fantasy JRPG, Unreal Engine 5.8.4, early pre-alpha, First Wake prelude. The November #713 gate and exact receipts below are historical baseline references, not the latest native candidate. Project acceptance and execution remain with the existing First Wake matrix and Systems Execution & Dependency Ledger; see [Notion source index](NOTION_SOURCE_INDEX.md). No new native authorization, merge or release follows from a documentation update.
+> **Current documentation boundary — 2026-12-21:** This handoff remains a public-safe navigation layer. Current private status is split between execution evidence, acceptance, and the isolated Great Greenwoods visual review. No candidate is promoted by this document. Current forward runtime work targets Unreal Engine 5.8.4; Godot and browser material below remain historical or maintenance-only unless a section explicitly says otherwise.
+
+> **Historical routing — 2026-12-03:** Begin with [root agent authority](../AGENTS.md) and [current README](../README.md): story-driven science-fantasy JRPG, Unreal Engine 5.8.4, early pre-alpha, First Wake prelude. The November #713 gate and exact receipts below are historical baseline references, not the latest native candidate. Project acceptance and execution remain with the existing First Wake matrix and Systems Execution & Dependency Ledger; see [Notion source index](NOTION_SOURCE_INDEX.md). No new native authorization, merge or release follows from a documentation update.
 
 > **CURRENT UNREAL-FIRST ROUTING — 2026-11-02:** New game work targets **Unreal Engine 5.8.4**, not Godot. Use [integrated PR #713 native review gate](../unreal/Docs/INTEGRATION_GATE_2026-11-02.md), [Unreal test commands](../unreal/Docs/UNREAL_TEST_COMMANDS.md), and [dependency register](../unreal/Docs/FIRST_WAKE_DEPENDENCY_HANDOFF_2026-11-02.md) for current review constraints. The seven-stop First Wake review is not proof of the full playable opening. Exact narrative sequencing is held in authorized private records. Earlier Godot-first directions on this page are dated historical routing only. Keep PRs draft until their exact-source native evidence passes.
 
@@ -29,7 +31,7 @@
 
 - Identify exact branch/commit and whether the task changes *story canon*, *visual direction*, *runtime behavior*, *tests*, or *documentation only*.
 - For new content, state the content authority and conflict check (especially character likeness, family relationships, the Dragonfly, map geography and late-game routes).
-- Implement GDScript/Godot for new runtime work. Existing JS behavior can serve as a bounded test oracle, not a new gameplay destination.
+- Implement C++/Blueprints for current Unreal runtime work. Existing Godot and JS behavior can serve only as bounded historical/reference evidence, not as a new gameplay destination.
 - Keep chapter-one native work, planetary Godot PR #364, and JS planetary prototypes #349/#363 distinct until deliberate integration.
 - Provide proof as **observed facts**, never substitute source static checks for rendered graphics or native Windows acceptance.
 - Do not merge drafts or publish binaries based solely on this document.
