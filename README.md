@@ -1,5 +1,7 @@
 # To Sail the Starry Sky
 
+> **Documentation status — 2026-12-21:** This repository is a public-safe mirror and historical implementation record. Active forward development targets Unreal Engine 5.8.4 and is currently being integrated through isolated candidates. The latest Great Greenwoods visual review remains isolated and not canonical; no production map, release, or completed First Wake is claimed here. Current records separate execution evidence, acceptance, visual review, and public disclosure. Dated sections below are retained for provenance and must not be read as a live player-build status page.
+
 **An independent, story-driven science-fantasy JRPG in early development.**
 
 Follow Ender, a young adventurer whose search for opportunity leads him aboard the *Aureate Wake*, an extraordinary dragonfly-inspired airship. What begins as a journey into unfamiliar territory gradually unfolds into an adventure of discovery, companionship and mysteries reaching far beyond the horizon.
@@ -19,12 +21,12 @@ The current focus is **First Wake**, the opening prelude and vertical slice. The
 - **Exploration:** grounded character movement, environmental interaction, authored cinematic-to-gameplay transitions and a coherent world.
 - **Combat:** cinematic, command-based Active Time Battle (ATB), with stat/formula-based action resolution, party cooperation and planned personal and team combat resources. The historical browser combat implementation is not the current ATB implementation.
 - **Characters:** an authored cast with a gradually expanding party. Character presentation, animation and recruitment remain subject to native gameplay and artistic acceptance.
-- **Visuals:** realistic-cinematic lighting, readable terrain and silhouettes, atmospheric depth and a physically convincing airship environment.
+- **Visuals:** the current direction is Starwoven 3D / Illustrated Cinematic 3D: readable terrain and silhouettes, atmospheric depth, purposeful composition, restrained harmonic illumination and a physically convincing airship environment.
 - **Development approach:** incremental integration, exact-candidate verification, preservation of earlier evidence and human review before release.
 
 ## First Wake — current milestone
 
-**December 8 scope update:** First Wake is a focused opening vertical slice, ending with the earned boarding of the Aureate Wake. The immediate development priority is a coherent, playable opening: exploration, initial combat and quest interactions, and a satisfying transition into the next chapter of the journey. Subsequent travel and ship-system development are outside this slice. Native integration and complete player acceptance are still in progress; no release or completed slice is claimed.
+**December 21 status:** First Wake remains a focused opening vertical slice ending with the earned boarding of the Aureate Wake. Active work is still converging exploration, introductory combat, quest progression, Hilltonia, harbor boarding and the closing transition. Isolated candidates and visual review maps remain separate from production acceptance; no completed slice, release or creator acceptance is claimed.
 
 ### Historical December 3 development checkpoint
 
