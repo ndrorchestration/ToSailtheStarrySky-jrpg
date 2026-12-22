@@ -1,6 +1,6 @@
 # To Sail the Starry Sky
 
-> **Documentation status — 2026-12-21:** This repository is a public-safe mirror and historical implementation record. Active forward development targets Unreal Engine 5.8.4 and is currently being integrated through isolated candidates. The latest Great Greenwoods visual review remains isolated and not canonical; no production map, release, or completed First Wake is claimed here. Current records separate execution evidence, acceptance, visual review, and public disclosure. Dated sections below are retained for provenance and must not be read as a live player-build status page.
+> **Documentation status — 2026-12-22:** This repository is a public-safe mirror and historical implementation record. Active forward development targets Unreal Engine 5.8.4 and is currently being integrated through isolated candidates. The latest Great Greenwoods visual review remains isolated and not canonical; no production map, release, or completed First Wake is claimed here. Current records separate execution evidence, acceptance, visual review, and public disclosure. Dated sections below are retained for provenance and must not be read as a live player-build status page.
 
 **An independent, story-driven science-fantasy JRPG in early development.**
 
@@ -26,7 +26,16 @@ The current focus is **First Wake**, the opening prelude and vertical slice. The
 
 ## First Wake — current milestone
 
-**December 21 status:** First Wake remains a focused opening vertical slice ending with the earned boarding of the Aureate Wake. Active work is still converging exploration, introductory combat, quest progression, Hilltonia, harbor boarding and the closing transition. Isolated candidates and visual review maps remain separate from production acceptance; no completed slice, release or creator acceptance is claimed.
+**December 22 milestone — end-to-end functional integration:** An internal development candidate reportedly completed the opening-to-closing route in one uninterrupted, approximately 19-minute session. Independent evidence review and stabilization remain pending, including a known water-related save defect. This is not a completed vertical slice, production acceptance, or release. Artistic identity, animation, combat experience, narrative, audio, onboarding and overall quality remain under development.
+
+### Development history
+
+- October 3, 2026 — earliest currently identified development activity under the former Aetherwake name; archival confirmation pending.
+- October 24, 2026 — reported project rename; archival confirmation pending.
+- October 31, 2026 — reported migration from Godot to Unreal Engine.
+- December 22, 2026 — reported end-to-end integration milestone, 80 elapsed calendar days after the identified start and 52 after the engine migration. These are elapsed dates, not labor days.
+
+The next priorities are evidence verification, defect correction and regression testing, followed by experiential and artistic convergence toward a representative vertical slice.
 
 ### Historical December 3 development checkpoint
 
